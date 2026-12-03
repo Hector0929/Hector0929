@@ -55,6 +55,12 @@ window.LAB = {
       href: 'daily-questmon/index.html',
       tags: ['NEW', 'React 19', 'Three.js']
     },
+    {
+      id: 'mebig-workflow', cat: 'projects', glyph: '循', title: '孩要來 MEBIG 開發流程實戰',
+      desc: '用 SDD + BDD + AI Loop Engineering 推進 24 個模組與 RLS 安全防線的開發經驗分享。',
+      href: 'mebig-workflow/index.html',
+      tags: ['NEW', 'TDD / BDD', 'Loop Engineering']
+    },
 
     { id: 'about', cat: 'lab', glyph: '人', title: '關於作者 (About Me)', desc: 'Hector Liu 14+ 年測試自動化實戰經歷與自傳。', href: 'about.html' }
   ]
