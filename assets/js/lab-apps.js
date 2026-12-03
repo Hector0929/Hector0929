@@ -7,6 +7,7 @@ window.LAB = {
     { id: 'music', name: '音樂', en: 'Music', blurb: '敬拜團與練琴用' },
     { id: 'faith', name: '信仰與社群', en: 'Faith', blurb: '教會與讀經相關' },
     { id: 'create', name: '影像與創作', en: 'Create', blurb: 'AI 修圖、提示詞與視覺實驗' },
+    { id: 'projects', name: '專案', en: 'Projects', blurb: '完整的獨立應用程式與系統作品' },
     { id: 'lab', name: '實驗室', en: 'Lab', blurb: '作者介紹與個人經歷' }
   ],
   apps: [
@@ -46,6 +47,13 @@ window.LAB = {
       desc: '記錄各種 AI 修圖效果、海報排版與結構化提示詞對照。',
       href: 'prompt-showcase/prompt-showcase.html',
       tags: ['NEW', 'Prompt', '9 案例']
+    },
+
+    {
+      id: 'daily-questmon', cat: 'projects', glyph: '怪', title: 'Daily QuestMon 每日怪獸挑戰',
+      desc: '親子共學與任務激勵平台：五科題庫、28 款小遊戲、3D 群島與 100 層怪獸塔。',
+      href: 'daily-questmon/index.html',
+      tags: ['NEW', 'React 19', 'Three.js']
     },
 
     { id: 'about', cat: 'lab', glyph: '人', title: '關於作者 (About Me)', desc: 'Hector Liu 14+ 年測試自動化實戰經歷與自傳。', href: 'about.html' }
