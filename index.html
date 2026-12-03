@@ -132,48 +132,6 @@
     .more:hover { color: var(--accent); transform: translateY(-1px); box-shadow: var(--neu-out); }
     .more:active { transform: translateY(1px); box-shadow: var(--neu-in-sm); }
 
-    /* ---------- 精選 ---------- */
-    .bento { display: grid; grid-template-columns: 1.3fr 1fr; gap: 22px; padding-bottom: 24px; }
-    .tile {
-      position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 8px;
-      min-height: 230px; padding: 30px 32px; border-radius: var(--radius);
-      background: var(--surface-hi); border: var(--rim);
-      box-shadow: var(--neu-out); transition: transform .25s, box-shadow .25s;
-    }
-    .tile:hover { transform: translateY(-3px); box-shadow: var(--neu-out-hover); }
-    .tile:active { transform: translateY(0); box-shadow: var(--neu-in); }
-    .tile.big { grid-row: span 2; min-height: 480px; }
-    .tile.wide { grid-column: 1 / -1; min-height: 196px; }
-    .tile .k {
-      display: inline-flex; align-self: flex-start; font-size: 12px; font-weight: 700; letter-spacing: .06em;
-      color: var(--tint); padding: 4px 12px; border-radius: 999px;
-      background: var(--inset-bg); box-shadow: var(--neu-in-sm);
-    }
-    .tile h3 { font-size: clamp(26px, 3.2vw, 35px); line-height: 1.15; letter-spacing: -.03em; position: relative; margin-top: 4px; color: var(--ink); }
-    .tile p { color: var(--ink-2); max-width: 30ch; position: relative; }
-    .tile .go {
-      margin-top: auto; align-self: flex-start; font-weight: 700; font-size: 14px; color: var(--accent);
-      padding: 8px 16px; border-radius: 999px; background: var(--surface);
-      box-shadow: var(--neu-out-sm); border: var(--rim); position: relative;
-      transition: transform .2s, box-shadow .2s;
-    }
-    .tile:hover .go { transform: translateX(2px); }
-
-    .keys { position: absolute; right: 26px; top: 26px; display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 14px; }
-    .keys span {
-      padding: 7px 13px; border-radius: 12px; background: var(--surface); color: var(--ink-2);
-      box-shadow: var(--neu-out-sm); border: var(--rim);
-    }
-    .keys span.on { background: var(--accent-grad); color: #fff; box-shadow: 4px 4px 10px rgba(255, 116, 38, .32), -2px -2px 6px rgba(255, 255, 255, .75); border-color: rgba(255, 255, 255, .3); }
-    .keys span.arrow { background: none; box-shadow: none; border: none; color: var(--ink-2); padding-inline: 2px; }
-    .big-num {
-      position: absolute; right: 28px; bottom: 20px; font-family: var(--f-display); font-weight: 800;
-      font-size: 112px; letter-spacing: -.05em; line-height: 1;
-      color: #dde2ea;
-      text-shadow: 3px 3px 6px rgba(255, 255, 255, .9), -2px -2px 5px rgba(163, 177, 198, .55);
-      font-variant-numeric: tabular-nums; pointer-events: none;
-    }
-
     /* ---------- 分類 ---------- */
     .cat { padding-block: 60px 8px; }
     .cat-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 20px; margin-bottom: 24px; }
@@ -230,15 +188,12 @@
       .nav .wrap { gap: 14px; }
       .nav-gh { display: none; }
       .hero { padding-block: 52px 36px; }
-      .bento { grid-template-columns: 1fr; }
-      .tile.big { grid-row: auto; min-height: 320px; }
-      .big-num { font-size: 72px; right: 20px; bottom: 14px; }
       .cat { padding-block: 44px 4px; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
-      .tile, .card, .btn, .more, .nav-pill, .chips a { transition: none; }
-      .tile:hover, .card:hover, .btn:hover, .more:hover, .chips a:hover { transform: none; }
+      .card, .btn, .more, .nav-pill, .chips a { transition: none; }
+      .card:hover, .btn:hover, .more:hover, .chips a:hover { transform: none; }
     }
   </style>
 </head>
@@ -266,37 +221,6 @@
           <a class="more" href="about.html">認識作者 (About Me) ›</a>
         </div>
       </div>
-    </section>
-
-    <section class="wrap bento" aria-label="精選">
-      <a class="tile big" data-cat="learn" href="multiplication_test.html">
-        <span class="k">精選 · 學習工具</span>
-        <h3>九九乘法挑戰</h3>
-        <p>同一組題庫，倒數、排名、鍵盤、射擊五種玩法。</p>
-        <span class="go">開始練習 ›</span>
-        <div class="big-num" aria-hidden="true">7×8</div>
-      </a>
-      <a class="tile" data-cat="music" href="chords_tranport.html">
-        <span class="k">音樂</span>
-        <h3>簡譜和弦移調</h3>
-        <p>拍照辨識簡譜，一鍵換調再匯出。</p>
-        <span class="go">打開工具 ›</span>
-        <div class="keys" aria-hidden="true"><span>C</span><span class="arrow">→</span><span class="on">D</span></div>
-      </a>
-      <a class="tile" data-cat="music" href="guitar_chords.html">
-        <span class="k">音樂 · 新工具</span>
-        <h3>吉他和弦查詢</h3>
-        <p>完整指法圖示、把位換算與仿真琴弦試聽。</p>
-        <span class="go">開始查詢 ›</span>
-        <div class="keys" aria-hidden="true"><span class="on">G</span><span>C</span><span>D</span></div>
-      </a>
-      <a class="tile wide" data-cat="create" href="prompt-showcase/prompt-showcase.html">
-        <span class="k">影像與創作 · 新收錄</span>
-        <h3>AI 修圖與提示詞案例庫</h3>
-        <p>記錄各種 AI 修圖效果、海報排版與結構化提示詞對照，支援 Markdown / JSON 一鍵複製。</p>
-        <span class="go">瀏覽案例庫 ›</span>
-        <div class="keys" aria-hidden="true"><span class="on">3:4</span><span>4:5</span><span>Prompt</span></div>
-      </a>
     </section>
 
     <div id="catalog"></div>
